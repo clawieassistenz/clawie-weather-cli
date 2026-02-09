@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "clawie-weather-cli"
+version = "0.1.0"
+description = "Small functional weather recommendation CLI"
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [{name = "Clawie"}]
+
+[project.scripts]
+weather-cli = "weather_cli.main:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
